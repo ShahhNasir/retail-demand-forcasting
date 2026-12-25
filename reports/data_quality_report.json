@@ -1,0 +1,41 @@
+{
+    "sales": {
+        "rows": 30490,
+        "daily_columns": 1913,
+        "missing_values": 0,
+        "duplicate_ids": 0,
+        "duplicate_item_store_pairs": 0,
+        "negative_sales": 0,
+        "zero_sales_cells": 39777094,
+        "total_sales": 65695409,
+        "unique_items": 3049,
+        "unique_stores": 10
+    },
+    "calendar": {
+        "rows": 1969,
+        "missing_values": 7542,
+        "duplicate_day_ids": 0,
+        "duplicate_dates": 0,
+        "invalid_dates": 0,
+        "nonconsecutive_date_intervals": 0,
+        "unique_weeks": 282,
+        "first_date": "2011-01-29",
+        "last_date": "2016-06-19"
+    },
+    "prices": {
+        "rows": 6841121,
+        "missing_values": 0,
+        "duplicate_keys": 0,
+        "zero_prices": 0,
+        "negative_prices": 0,
+        "unique_items": 3049,
+        "unique_stores": 10,
+        "unique_weeks": 282
+    },
+    "relationships": {
+        "sales_days_missing_from_calendar": 0,
+        "calendar_days_without_sales": 56,
+        "sales_item_store_pairs_without_prices": 0,
+        "price_item_store_pairs_without_sales": 0
+    }
+}
