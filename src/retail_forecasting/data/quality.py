@@ -1,6 +1,9 @@
 from __future__ import annotations
+
 from typing import Any
+
 import pandas as pd
+
 
 def audit_sales(df: pd.DataFrame) -> dict[str, Any]:
     """Audit the historical sales dataset."""

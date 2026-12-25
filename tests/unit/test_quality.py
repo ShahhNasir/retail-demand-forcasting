@@ -8,7 +8,6 @@ from retail_forecasting.data.quality import (
 )
 
 
-
 def test_sales_audit_detects_duplicate_ids():
     sales = pd.DataFrame({
         "id": ["A", "A"],

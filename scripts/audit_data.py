@@ -11,7 +11,6 @@ from retail_forecasting.data.quality import (
     audit_sales,
 )
 
-
 ROOT = Path(__file__).resolve().parents[1]
 RAW = ROOT / "data" / "raw"
 REPORTS = ROOT / "reports"
