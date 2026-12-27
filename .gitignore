@@ -28,6 +28,11 @@ data/processed/*
 artifacts/*
 !artifacts/.gitkeep
 
+# Required inference artifacts
+!artifacts/retail_demand_xgboost_v3.json
+!artifacts/category_vocabularies.json
+!artifacts/model_metadata.json
+
 # Testing
 .pytest_cache/
 .coverage

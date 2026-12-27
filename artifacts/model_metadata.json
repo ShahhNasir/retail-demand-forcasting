@@ -1,0 +1,20 @@
+
+{
+  "project": "Retail Demand Forecasting",
+  "model_name": "XGBoost Retail Demand Forecaster",
+  "model_version": "3.0",
+  "model_file": "retail_demand_xgboost_v3.json",
+  "prediction_target": "target_sales",
+  "evaluation_metric": "WAPE",
+  "evaluation_wape_percent": 41.085585,
+  "evaluation_mae": 3.974714,
+  "best_iteration": 153,
+  "feature_count": 33,
+  "training_weeks": 248,
+  "early_stopping_weeks": 4,
+  "evaluation_weeks": 8,
+  "information_delay_weeks": 4,
+  "dataset": "M5 Walmart Sales",
+  "evaluation_type": "Retrospective rolling-origin temporal holdout",
+  "status": "Champion - provisional"
+}
