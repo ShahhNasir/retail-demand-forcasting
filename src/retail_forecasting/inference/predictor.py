@@ -1,5 +1,5 @@
-
 import json
+import os
 from pathlib import Path
 
 import numpy as np
@@ -8,16 +8,19 @@ import xgboost as xgb
 
 PROJECT_ROOT = Path(__file__).resolve().parents[3]
 
+ARTIFACTS_DIR = Path(
+    os.getenv(
+        "RETAIL_FORECAST_ARTIFACT_DIR",
+        str(PROJECT_ROOT / "artifacts"),
+    )
+)
+
 DEFAULT_MODEL_PATH = (
-    PROJECT_ROOT
-    / "artifacts"
-    / "retail_demand_xgboost_v3.json"
+    ARTIFACTS_DIR / "retail_demand_xgboost_v3.json"
 )
 
 DEFAULT_CATEGORY_PATH = (
-    PROJECT_ROOT
-    / "artifacts"
-    / "category_vocabularies.json"
+    ARTIFACTS_DIR / "category_vocabularies.json"
 )
 
 MODEL_VERSION = "3.0"

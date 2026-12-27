@@ -1,0 +1,45 @@
+
+# Git
+.git/
+.github/
+
+# Python environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Testing and linting
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Raw and processed datasets
+data/
+
+# Development files
+tests/
+scripts/
+notebooks/
+.ipynb_checkpoints/
+
+# Ignore all artifacts except inference requirements
+artifacts/*
+!artifacts/retail_demand_xgboost_v3.json
+!artifacts/category_vocabularies.json
+!artifacts/model_metadata.json
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.*

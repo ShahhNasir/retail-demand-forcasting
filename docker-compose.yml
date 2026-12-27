@@ -1,0 +1,16 @@
+
+services:
+  retail-forecast-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    container_name: retail-demand-forecasting-api
+
+    ports:
+      - "8001:8000"
+
+    environment:
+      PYTHONUNBUFFERED: "1"
+
+    restart: unless-stopped

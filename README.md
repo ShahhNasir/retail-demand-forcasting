@@ -105,3 +105,84 @@ No model performance or deployment claims are made until verified.
 ## 11. License
 
 License to be determined.
+
+
+
+
+## Docker Deployment
+
+The forecasting API can be run inside a Docker container using Docker Compose.
+
+### Prerequisites
+
+- Docker Desktop
+- Docker Compose
+- The trained XGBoost v3 model and inference artifacts
+
+### Build and start
+
+From the project root:
+
+```bash
+docker compose build
+docker compose up -d
+```
+
+### Verify the container
+
+```bash
+docker compose ps
+docker compose logs --tail=100 retail-forecast-api
+```
+
+The container includes a health check that calls the `/health` endpoint.
+
+### API endpoints
+
+The service is exposed on port 8001 on the host.
+
+| Endpoint | Method | Purpose |
+|---|---|---|
+| `/health` | GET | API and model health |
+| `/model-info` | GET | Model metadata |
+| `/predict` | POST | Generate demand predictions |
+| `/docs` | GET | Interactive Swagger documentation |
+
+Open the interactive API documentation:
+
+http://localhost:8001/docs
+
+### Stop the service
+
+```bash
+docker compose down
+```
+
+### Container design
+
+- Python 3.12 slim base image
+- XGBoost CPU inference
+- FastAPI and Uvicorn
+- Non-root application user
+- Model artifacts packaged inside the image
+- Docker health check
+- Docker Compose orchestration
+
+### Model evaluation
+
+The current champion is XGBoost v3.0.
+
+- Features: 33
+- Evaluation WAPE: 41.085585%
+- Evaluation MAE: 3.974714
+- Evaluation: Retrospective rolling-origin temporal holdout
+
+The reported evaluation is not an untouched, never-inspected test set. See the model evaluation documentation for details.
+
+### Current limitations
+
+- No authentication or API authorization.
+- No external production deployment.
+- No persistent prediction storage.
+- No automated model retraining.
+- Predictions depend on correctly constructed historical and calendar features.
