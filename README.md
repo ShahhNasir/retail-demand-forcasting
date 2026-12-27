@@ -102,6 +102,17 @@ Currently under development.
 
 No model performance or deployment claims are made until verified.
 
+## Documentation
+
+Detailed technical documentation is available in the `docs/` directory.
+
+| Document | Description |
+|---|---|
+| [System Architecture](docs/architecture.md) | System components, data flow, model inference and API architecture. |
+| [Feature Engineering](docs/decisions/feature_engineering.md) | Demand, calendar, pricing and intermittency feature design. |
+| [Model Evaluation](docs/model_evaluation.md) | Baseline comparisons, temporal evaluation, metrics and error analysis. |
+
+
 ## 11. License
 
 License to be determined.
